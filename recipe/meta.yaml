@@ -1,13 +1,13 @@
 {% set name = "pygeoif" %}
-{% set version = "1.6.0" %}
+{% set version = "1.7.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/pygeoif-{{ version }}.tar.gz
-  sha256: eb0efa59c6573ea2cadce69a7ea9d2d10394b895ed47831c00d44752219c01be
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/pygeoif-{{ version }}.tar.gz
+  sha256: 87d20e9399c2625aa5fbfc1e16a3b13bdd5ca34a518b9b6711523a4088d304f5
 
 build:
   noarch: python
@@ -20,7 +20,7 @@ requirements:
     - setuptools
     - pip
   run:
-    - typing_extensions
+    - typing_extensions >=4.4.0
     - python >={{ python_min }}
     - typing-extensions
 
