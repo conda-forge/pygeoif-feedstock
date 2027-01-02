@@ -1,5 +1,5 @@
 {% set name = "pygeoif" %}
-{% set version = "1.7.0" %}
+{% set version = "1.8.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/pygeoif-{{ version }}.tar.gz
-  sha256: 87d20e9399c2625aa5fbfc1e16a3b13bdd5ca34a518b9b6711523a4088d304f5
+  sha256: 905425aecde81822cab1d39318eeee71ce3f09da0e563ed88c8bd73898fd96fc
 
 build:
   noarch: python
